@@ -144,6 +144,8 @@ flutter build ios --release
 ```
 
 
-### Hasil di android dan iphone
-![alt text](ezgif.com-gif-maker.gif)
+### Hasil di android dan iOS
+#### Android
+![alt text](ezgif.com-gif-maker-3.gif)
+#### IOS
 ![alt text](ezgif.com-gif-maker-2.gif)
